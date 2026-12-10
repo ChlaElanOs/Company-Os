@@ -1,2 +1,2 @@
-# Company-Os
-try
+# CHLAÈLAN-OS
+WISH IT GOODLUCK....
